@@ -9,9 +9,9 @@ The physical machine will host the virtualised cybersecurity lab environment.
 | Device | Apple MacBook |
 | Processor | Apple M5 Pro |
 | Processor Architecture | ARM64 (Apple Silicon) |
-| Operating System | macOS (version to be confirmed) |
+| Operating System | macOS Tahoe 26 |
 | Installed RAM | 24 GB |
-| Available Storage | To be confirmed |
+| Available Storage | 684.23 GB |
 
 ## Virtualisation Requirements
 
@@ -29,8 +29,12 @@ The available memory and storage will determine how many virtual machines can ru
 
 ## Hardware Assessment
 
-Processor confirmed: Apple M5 Pro.
+The following hardware specifications have been confirmed:
 
-Memory, storage and macOS version will be confirmed before selecting virtualisation software and operating system images.
+- Processor: Apple M5 Pro
+- Architecture: ARM64 (Apple Silicon)
+- Memory: 24 GB
+- Available Storage: 684.23 GB
+- Operating System: macOS Tahoe 26
 
-**Status:** Hardware assessment in progress.
+**Status:** Hardware assessment completed.
